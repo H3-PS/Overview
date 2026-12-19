@@ -22,47 +22,47 @@ Personal wellness management, privacy-focused fitness applications, collaborativ
 
 ### Core Engineering Concepts
 
-##### Health Data Integration
+#### Health Data Integration
 
 Integrate health information from at least two external source applications or providers, either directly or through a common health-data interface. Handle integration permissions, data retrieval, source attribution, and synchronization.
 
-##### Health Data Normalization
+#### Health Data Normalization
 
 Establish a consistent representation of imported health measurements. Handle overlapping records, duplicate measurements, inconsistent units, missing information, and source updates using documented processing rules.
 
-##### Personal Wellness Analytics
+#### Personal Wellness Analytics
 
 Provide historical trends for sleep duration, sleep consistency, physical activity, and exercise. Support cross-metric comparisons that help users explore relationships between activity and sleep without presenting observed correlations as established causal relationships.
 
-##### Menstrual Cycle Tracking
+#### Menstrual Cycle Tracking
 
 Support recording menstrual dates, visualizing cycle histories, calculating cycle intervals, and estimating upcoming periods when sufficient historical information is available. Clearly distinguish recorded information from estimates.
 
-##### End-to-End Encryption
+#### End-to-End Encryption
 
 Encrypt health records and shared summaries before transmitting them to the backend. Implement secure client-side key generation, storage, and a documented recovery mechanism using established cryptographic libraries.
 
-##### Encrypted Synchronization
+#### Encrypted Synchronization
 
 Support encrypted storage and synchronization of personal health records across authorized devices. The backend must not possess plaintext health records or private decryption keys.
 
-##### Partner Pairing and Selective Sharing
+#### Partner Pairing and Selective Sharing
 
 Allow users to establish trusted partner relationships through an invitation and acceptance workflow. Provide predefined disclosure levels for supported health categories, enabling users to share selected summaries without exposing unnecessary underlying measurements. Ordinary pairing and sharing must not require manual key exchange.
 
-##### Privacy Preserving Insight Computation
+#### Privacy Preserving Insight Computation
 
 Compute personal analytics and partner-visible summaries on authorized client devices. Ensure that partners receive only the information explicitly selected for sharing.
 
-##### Privacy and Data Control
+#### Privacy and Data Control
 
  Allow users to modify sharing permissions, revoke future partner access, export their health information, and delete stored records. Communicate the limitations of revoking information that a recipient has already viewed or retained.
 
- ##### Healthcare Data Security
+#### Healthcare Data Security
 
  Implement and document technical safeguards aligned with the HIPAA Security Rule's technical safeguard standards. Map each implemented control to the relevant standard, covering access control, audit controls, integrity, authentication, and transmission security. Audit logs must not contain plaintext health information. Administrative and physical safeguards, formal compliance, and certification are not required.
 
-##### User Defined Wellness Goals
+#### User Defined Wellness Goals
 
 Allow users to set, change, and remove their own sleep and physical activity goals, with progress computed on authorized client devices. Share goal progress with a partner only when the user selects it. If a general reference range is displayed, cite its published source and do not present it as personal medical advice.
 
